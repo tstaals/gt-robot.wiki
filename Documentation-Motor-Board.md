@@ -2,9 +2,9 @@ original source and as backup here : http://doit-nodemcu-motor.doit.am/
 
 Input Power:
 
-*motor power (VM): 4.5~36V, can be powered seperately;
-*control power (VIN): 4.5V~9V(10V MAX), can be powered seperately;
-*provide the shorcut connector (short by VM and VIM), thus can use one power source (must be 4.5V~9V) to complete the drive and control for motor at a time.
+* motor power (VM): 4.5-36V, can be powered seperately;
+* control power (VIN): 4.5V-9V(10V MAX), can be powered seperately;
+* provide the shorcut connector (short by VM and VIM), thus can use one power source (must be 4.5V~9V) to complete the drive and control for motor at a time.
 
 Logic working current Iss:<=60mA (Vi=L), <=(Vi=H);
 
